@@ -1,0 +1,28 @@
+{
+  "name": "auto-clip",
+  "version": "0.1.0",
+  "private": true,
+  "description": "全自动剪辑获流通路 MVP — 构思→混剪→手动发布包",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "packages/publishers/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "cli": "tsx apps/cli/src/index.ts",
+    "demo": "tsx apps/cli/src/index.ts demo",
+    "fixtures": "node scripts/generate-fixtures.mjs",
+    "worker": "tsx apps/worker/src/index.ts once",
+    "typecheck": "tsc -b --pretty false",
+    "test": "tsx --test packages/idea-engine/src/idea.test.ts packages/analytics/src/analytics.test.ts packages/publishers/alipay/src/api.test.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

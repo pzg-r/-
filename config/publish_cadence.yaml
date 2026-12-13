@@ -1,0 +1,33 @@
+# 冷启动发布节奏（AccountReactivation §2.1）
+# manual_publish_only=true 定稿：api 插件启用前保持
+
+phase: R1
+manual_publish_only: true
+
+phases:
+  R0:
+    description: 自检 + 备库存，0 条对外
+    min_interval_hours: 999
+    max_per_day: 0
+    max_per_week: 0
+    require_prev_audit_settled: true
+  R1:
+    description: 试水，每 2–3 天 1 条
+    min_interval_hours: 48
+    max_per_day: 1
+    max_per_week: 3
+    require_prev_audit_settled: true
+  R2:
+    description: 激活，每周 3–5 条
+    min_interval_hours: 24
+    max_per_day: 1
+    max_per_week: 5
+    require_prev_audit_settled: true
+  R3:
+    description: 稳态，日更 ≤1–2
+    min_interval_hours: 12
+    max_per_day: 2
+    max_per_week: 14
+    require_prev_audit_settled: false
+
+pause_on_copyright_reject: true

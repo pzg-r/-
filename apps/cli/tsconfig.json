@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "composite": true
+  },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/config" },
+    { "path": "../../packages/idea-engine" },
+    { "path": "../../packages/script-gen" },
+    { "path": "../../packages/media-pipeline" },
+    { "path": "../../packages/account-reactivation" },
+    { "path": "../../packages/publishers/core" },
+    { "path": "../../packages/publishers/alipay" },
+    { "path": "../../packages/analytics" },
+    { "path": "../../packages/monetization" }
+  ]
+}

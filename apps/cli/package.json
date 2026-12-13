@@ -1,0 +1,21 @@
+{
+  "name": "@auto-clip/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "auto-clip": "./src/index.ts"
+  },
+  "dependencies": {
+    "@auto-clip/account-reactivation": "0.1.0",
+    "@auto-clip/analytics": "0.1.0",
+    "@auto-clip/config": "0.1.0",
+    "@auto-clip/idea-engine": "0.1.0",
+    "@auto-clip/media-pipeline": "0.1.0",
+    "@auto-clip/monetization": "0.1.0",
+    "@auto-clip/publishers-alipay": "0.1.0",
+    "@auto-clip/publishers-core": "0.1.0",
+    "@auto-clip/script-gen": "0.1.0",
+    "@auto-clip/shared": "0.1.0"
+  }
+}

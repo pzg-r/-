@@ -1,0 +1,32 @@
+[
+  {
+    "file": "own_clip.mp4",
+    "channel": "own",
+    "tags": ["lifestyle", "broll"],
+    "provenance": {
+      "owner": "demo-operator",
+      "rights_note": "fixture self-owned test clip for MVP demo"
+    }
+  },
+  {
+    "file": "overseas_clip.mp4",
+    "channel": "overseas",
+    "tags": ["city", "night"],
+    "provenance": {
+      "source_url": "https://example.invalid/demo-stock/overseas_clip",
+      "license_asserted": "demo-cc0-fixture",
+      "asserted_by": "demo-operator",
+      "region": "demo"
+    }
+  },
+  {
+    "file": "ai_clip.mp4",
+    "channel": "ai",
+    "tags": ["abstract", "ai"],
+    "provenance": {
+      "model": "fixture-generator",
+      "prompt_summary": "solid-color motion placeholder labeled AI",
+      "ai_generated": true
+    }
+  }
+]
