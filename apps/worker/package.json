@@ -1,0 +1,10 @@
+{
+  "name": "@auto-clip/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@auto-clip/cli": "0.1.0",
+    "@auto-clip/config": "0.1.0"
+  }
+}
